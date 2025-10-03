@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 21</title>
+</head>
+<body>
+  <form>
+    Nombre: <input type="text" id="nombre"><br><br>
+    <button type="button" onclick="mostrarNombre()">Mostrar</button>
+  </form>
+
+  <script>
+    function mostrarNombre() {
+      let nombre = document.getElementById("nombre").value;
+      alert("Hola " + nombre);
+    }
+  </script>
+</body>
+</html>

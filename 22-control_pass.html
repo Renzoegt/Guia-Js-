@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 22</title>
+</head>
+<body>
+  <form>
+    Usuario: <input type="text" id="usuario"><br><br>
+    Clave: <input type="password" id="clave"><br><br>
+    <button type="button" onclick="login()">Ingresar</button>
+  </form>
+
+  <script>
+    function login() {
+      let usuario = document.getElementById("usuario").value;
+      let clave = document.getElementById("clave").value;
+      if (usuario === "admin" && clave === "1234") {
+        alert("Acceso permitido");
+      } else {
+        alert("Acceso denegado");
+      }
+    }
+  </script>
+</body>
+</html>
