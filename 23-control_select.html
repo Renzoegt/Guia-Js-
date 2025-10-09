@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 23</title>
+</head>
+<body>
+  <form>
+    Seleccione una fruta:
+    <select id="fruta">
+      <option>Manzana</option>
+      <option>Pera</option>
+      <option>Banana</option>
+      <option>Naranja</option>
+    </select>
+    <button type="button" onclick="mostrarFruta()">Mostrar</button>
+  </form>
+
+  <script>
+    function mostrarFruta() {
+      let fruta = document.getElementById("fruta").value;
+      alert("Usted eligió: " + fruta);
+    }
+  </script>
+</body>
+</html>

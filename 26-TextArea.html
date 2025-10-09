@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 25</title>
+</head>
+<body>
+  <form>
+    <p>Seleccione su nivel:</p>
+    <input type="radio" name="nivel" value="Básico"> Básico<br>
+    <input type="radio" name="nivel" value="Intermedio"> Intermedio<br>
+    <input type="radio" name="nivel" value="Avanzado"> Avanzado<br><br>
+    <button type="button" onclick="mostrarNivel()">Mostrar nivel</button>
+  </form>
+
+  <script>
+    function mostrarNivel() {
+      let niveles = document.getElementsByName("nivel");
+      for (let i = 0; i < niveles.length; i++) {
+        if (niveles[i].checked) {
+          alert("Nivel seleccionado: " + niveles[i].value);
+          return;
+        }
+      }
+      alert("No seleccionaste ningún nivel");
+    }
+  </script>
+</body>
+</html>

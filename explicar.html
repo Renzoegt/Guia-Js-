@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Abrir Enlaces con Imágenes (onMouseOver)</title>
+    <meta charset="UTF-8">
+    <style>
+        .mail-icon {
+            width: 80px;  
+            height: auto;
+            margin: 10px;
+            cursor: pointer; 
+        }
+    </style>
+</head>
+<body>
+
+    <img src="./Assets/cat.png" alt="Yahoo Mail" class="mail-icon" onMouseOver="abrirPestana('https://mail.yahoo.com')">
+    <img src="./Assets/cat.png" alt="Outlook Mail" class="mail-icon" onMouseOver="abrirPestana('https://outlook.live.com')">
+    <img src="./Assets/cat.png" alt="Gmail" class="mail-icon" onMouseOver="abrirPestana('https://mail.google.com')">
+    <script>
+        function abrirPestana(url) {
+            window.open(url, '_blank');
+        }
+    </script>
+
+</body>
+</html>

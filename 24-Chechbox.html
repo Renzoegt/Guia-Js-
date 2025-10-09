@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 24</title>
+</head>
+<body>
+  <form>
+    <p>Seleccione su genero de pelicula favorito:</p>
+    <input type="checkbox" id="js"> JavaScript<br>
+    <input type="checkbox" id="py"> Python<br>
+    <input type="checkbox" id="java"> Java<br><br>
+    <button type="button" onclick="mostrarSeleccion()">Mostrar selección</button>
+  </form>
+
+  <script>
+    function mostrarSeleccion() {
+      let seleccion = "";
+      if (document.getElementById("js").checked) seleccion += "JavaScript ";
+      if (document.getElementById("py").checked) seleccion += "Python ";
+      if (document.getElementById("java").checked) seleccion += "Java ";
+      alert("Seleccionaste: " + (seleccion || "ninguno"));
+    }
+  </script>
+</body>
+</html>
